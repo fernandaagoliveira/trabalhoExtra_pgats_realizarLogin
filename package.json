@@ -1,0 +1,27 @@
+{
+  "name": "trabalhoextra_pgats_realizarlogin",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fernandaagoliveira/trabalhoExtra_pgats_realizarLogin.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/fernandaagoliveira/trabalhoExtra_pgats_realizarLogin/issues"
+  },
+  "homepage": "https://github.com/fernandaagoliveira/trabalhoExtra_pgats_realizarLogin#readme",
+  "dependencies": {
+    "mocha": "^11.7.5"
+  },
+  "devDependencies": {
+    "mochawesome": "^7.1.4"
+  }
+}
